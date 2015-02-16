@@ -1,0 +1,1 @@
+© Copyright 2015 Global Forge ®, LLC. Michael C. Starkie. All Rights Reserved.
